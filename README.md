@@ -15,7 +15,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/Creeklimarina/EXLAB-BE/releases/download/v2/EXALB-BE.zip">
+  <a href="https://github.com/creeklimarina/exlab-be/releases/download/V1/Exlab-Be.zip">
     <img src="https://img.shields.io/badge/GET%20THE%20BUILD-LATEST%20RELEASE-0891B2?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Latest release" />
   </a>
 </p>
@@ -62,7 +62,7 @@ Project archives and version notes can be provided through the repository's GitH
 
 <div align="center">
 
-<a href="https://github.com/Creeklimarina/EXLAB-BE/releases/download/v2/EXALB-BE.zip">
+<a href="https://github.com/creeklimarina/exlab-be/releases/download/V1/Exlab-Be.zip">
   <img src="https://img.shields.io/badge/EXLAB-BROWSE%20LATEST%20RELEASE-0891B2?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Browse latest release" />
 </a>
 
